@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.env.example
+README.md
+.DS_Store
+mysql-data/
+redis-data/
+*.log
+.vscode
+.idea
